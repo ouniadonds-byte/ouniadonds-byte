@@ -36,10 +36,6 @@ Normalised MCD/MLD, triggers, stored procedures and analytical reports.
 
 ### 🏛️ Architecture & Engineering
 
-**Villa Moderne: interactive scroll tour**  
-Villa on a 30 × 20 m lot (R+2 with roof terrace), modelled in ArchiCAD and automated in Python through its API, with photoreal renders and a scroll-driven walkthrough.  
-🔗 [Visit the villa](https://ouniadonds-byte.github.io/villa-moderne/)
-
 **Architecture & Engineering Services**  
 Full-stack web app for a design studio: portfolio, house plans, BIM training and a secure client-request system with an admin back office.  
 `PHP 8 OOP` `MySQL` `JavaScript`  
